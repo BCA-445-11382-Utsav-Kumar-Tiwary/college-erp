@@ -1,0 +1,142 @@
+/* ===============================
+EDIT SUBJECT PAGE PERSONAL CSS
+NO GLOBAL CONFLICT
+=============================== */
+
+.edit-subject-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.edit-subject-page .page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.edit-subject-page .page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* CARD */
+
+.edit-subject-page .edit-subject-card{
+    background:#fff;
+    border-radius:14px;
+    padding:24px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+/* FORM */
+
+.edit-subject-page .form-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+}
+
+.edit-subject-page .form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.edit-subject-page .form-group.full{
+    grid-column:1 / -1;
+}
+
+/* LABEL */
+
+.edit-subject-page label{
+    font-size:14px;
+    font-weight:600;
+    color:#334155;
+    margin-bottom:6px;
+}
+
+/* INPUT */
+
+.edit-subject-page input,
+.edit-subject-page select{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    font-size:14px;
+    background:#f8fafc;
+    transition:.2s;
+}
+
+.edit-subject-page input:focus,
+.edit-subject-page select:focus{
+    border-color:#2563eb;
+    background:#fff;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* ACTIONS */
+
+.edit-subject-page .form-actions{
+    margin-top:22px;
+    display:flex;
+    gap:12px;
+}
+
+/* SAVE */
+
+.edit-subject-page .btn-save{
+    background:#2563eb;
+    color:#fff;
+    padding:11px 22px;
+    border-radius:10px;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.edit-subject-page .btn-save:hover{
+    background:#1e40af;
+}
+
+/* CANCEL */
+
+.edit-subject-page .btn-cancel{
+    background:#f1f5f9;
+    color:#0f172a;
+    padding:11px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.edit-subject-page .page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.edit-subject-page .form-actions{
+    flex-direction:column;
+}
+
+.edit-subject-page .btn-save,
+.edit-subject-page .btn-cancel{
+    width:100%;
+    text-align:center;
+}
+
+}
+
+/* SAFETY */
+
+.edit-subject-page *{
+    max-width:100%;
+}

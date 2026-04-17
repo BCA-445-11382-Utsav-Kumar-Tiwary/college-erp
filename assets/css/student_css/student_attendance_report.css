@@ -1,0 +1,72 @@
+.download-container{
+padding:25px;
+}
+
+/* HEADER */
+.page-header h2{
+margin:0;
+gap: 10px;
+font-size:26px;
+font-weight:700;
+}
+
+.page-header p{
+margin-top:5px;
+color:#64748b;
+}
+
+/* CARD */
+.download-card{
+background:#fff;
+padding:25px;
+border-radius:14px;
+margin-top:20px;
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
+max-width:500px;
+}
+
+/* FORM */
+.form-group{
+margin-bottom:18px;
+}
+
+.form-group label{
+display:block;
+font-weight:600;
+margin-bottom:6px;
+}
+
+.form-group select{
+width:100%;
+padding:12px;
+border-radius:8px;
+border:1px solid #e2e8f0;
+font-size:15px;
+}
+
+/* BUTTON */
+.download-btn{
+width:100%;
+padding:14px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:10px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.download-btn:hover{
+background:#1d4ed8;
+}
+
+/* BACK */
+.back-btn{
+display:inline-block;
+margin-top:20px;
+text-decoration:none;
+color:#2563eb;
+font-weight:600;
+}

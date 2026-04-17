@@ -1,0 +1,136 @@
+/* =============================
+PARENT VIEW PAGE PERSONAL CSS
+NO GLOBAL CONFLICT
+============================= */
+
+.parent-view-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.parent-view-page .page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+/* SEARCH CARD */
+
+.parent-search-card{
+    background:#fff;
+    padding:18px;
+    border-radius:14px;
+    margin-bottom:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+.parent-search-form{
+    display:flex;
+    gap:12px;
+}
+
+.parent-search-input{
+    flex:1;
+    padding:12px 14px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    font-size:14px;
+    background:#f8fafc;
+}
+
+.parent-search-input:focus{
+    border-color:#2563eb;
+    background:#fff;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+.parent-search-btn{
+    padding:12px 22px;
+    border-radius:10px;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+}
+
+/* TABLE CARD */
+
+.parent-table-card{
+    background:#fff;
+    border-radius:14px;
+    padding:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+.parent-table-wrap{
+    width:100%;
+    overflow-x:auto;
+}
+
+/* TABLE */
+
+.parent-table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:900px;
+}
+
+.parent-table th{
+    background:#0f172a;
+    color:#fff;
+    padding:14px;
+    font-size:14px;
+}
+
+.parent-table td{
+    padding:14px;
+    border-bottom:1px solid #e2e8f0;
+    font-size:14px;
+}
+
+.parent-table tbody tr:hover{
+    background:#f8fafc;
+}
+
+/* ACTION */
+
+.action-btns{
+    white-space:nowrap;
+}
+
+.btn-edit{
+    background:#f59e0b;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+    margin-right:6px;
+}
+
+.btn-delete{
+    background:#ef4444;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.parent-search-form{
+    flex-direction:column;
+}
+
+.parent-table{
+    min-width:700px;
+}
+
+}

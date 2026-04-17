@@ -1,0 +1,163 @@
+/* =================================
+VIEW COURSES PAGE PERSONAL CSS
+NO GLOBAL CONFLICT
+================================= */
+
+.view-courses-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.view-courses-page .page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.view-courses-page .page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* ADD BUTTON */
+
+.view-courses-page .btn-add{
+    background:#2563eb;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.view-courses-page .btn-add:hover{
+    background:#1e40af;
+}
+
+/* SEARCH */
+
+.view-courses-page .list-search{
+    background:#fff;
+    padding:18px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+    margin-bottom:20px;
+}
+
+.view-courses-page .search-form{
+    display:flex;
+    gap:12px;
+}
+
+.view-courses-page .search-form input{
+    flex:1;
+    padding:12px 14px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    background:#f8fafc;
+}
+
+.view-courses-page .search-form button{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+/* TABLE CARD */
+
+.view-courses-page .list-wrapper{
+    background:#fff;
+    border-radius:14px;
+    padding:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+/* TABLE WRAP */
+
+.view-courses-page .table-wrap{
+    width:100%;
+    overflow-x:auto;
+}
+
+/* TABLE */
+
+.view-courses-page .erp-table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:700px;
+}
+
+.view-courses-page .erp-table th{
+    background:#0f172a;
+    color:#fff;
+    padding:14px;
+    font-size:14px;
+    text-align:left;
+}
+
+.view-courses-page .erp-table td{
+    padding:14px;
+    border-bottom:1px solid #e2e8f0;
+    font-size:14px;
+    color:#334155;
+}
+
+/* ACTION BUTTONS */
+
+.view-courses-page .action-buttons{
+    display:flex;
+    gap:8px;
+}
+
+.view-courses-page .btn-edit{
+    background:#f59e0b;
+    color:#fff;
+    padding:6px 14px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+}
+
+.view-courses-page .btn-delete{
+    background:#ef4444;
+    color:#fff;
+    padding:6px 14px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:13px;
+}
+
+/* NO DATA */
+
+.view-courses-page .no-data{
+    text-align:center;
+    padding:20px;
+    color:#64748b;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.view-courses-page .page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.view-courses-page .search-form{
+    flex-direction:column;
+}
+
+.view-courses-page .search-form button{
+    width:100%;
+}
+
+}

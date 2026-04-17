@@ -1,0 +1,58 @@
+.table-responsive{
+width:100%;
+overflow-x:auto;
+}
+
+.erp-table{
+width:100%;
+border-collapse:collapse;
+min-width:900px;
+}
+
+.erp-table th{
+background:#f8fafc;
+padding:12px;
+text-align:left;
+font-size:14px;
+border-bottom:1px solid #e2e8f0;
+}
+
+.erp-table td{
+padding:12px;
+border-bottom:1px solid #f1f5f9;
+font-size:14px;
+}
+
+.erp-table tr:hover{
+background:#f8fafc;
+}
+
+.no-data{
+text-align:center;
+padding:30px;
+color:#64748b;
+}
+
+.btn-edit{
+background:#e0f2fe;
+color:#0369a1;
+padding:6px 12px;
+border-radius:8px;
+text-decoration:none;
+margin-right:6px;
+}
+
+.btn-delete{
+background:#fee2e2;
+color:#b91c1c;
+padding:6px 12px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.alert.success{
+background:#dcfce7;
+padding:12px;
+border-radius:10px;
+margin-bottom:15px;
+}

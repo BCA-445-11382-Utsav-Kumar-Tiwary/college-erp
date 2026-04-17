@@ -1,0 +1,178 @@
+/* =================================
+VIEW STUDENTS PAGE PERSONAL CSS
+MATCHED WITH YOUR PHP STRUCTURE
+NO GLOBAL CONFLICT
+================================= */
+
+/* PAGE WRAPPER */
+.view-students-page{
+    width:100%;
+    padding-bottom:40px;
+    overflow-x:hidden;
+}
+
+/* ================= HEADER ================= */
+
+.view-students-page .erp-page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.view-students-page .erp-page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* ================= CARD ================= */
+
+.view-students-page .erp-card{
+    background:#fff;
+    border-radius:14px;
+    padding:20px;
+    margin-bottom:22px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+    max-width:100%;
+}
+
+/* ================= FILTER GRID ================= */
+
+.view-students-page .erp-filter-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:18px;
+}
+
+/* INPUTS */
+
+.view-students-page input,
+.view-students-page select{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    font-size:14px;
+    background:#f8fafc;
+    transition:.2s;
+}
+
+.view-students-page input:focus,
+.view-students-page select:focus{
+    border-color:#2563eb;
+    background:#fff;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* APPLY BUTTON ALIGN */
+
+.view-students-page .erp-btn-dark{
+    height:46px;
+    align-self:end;
+    white-space:nowrap;
+}
+
+/* ================= TABLE WRAPPER ================= */
+
+.view-students-page .erp-table-wrap{
+    width:100%;
+    overflow-x:auto;
+}
+
+/* ================= TABLE ================= */
+
+.view-students-page .erp-table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:900px;
+}
+
+.view-students-page .erp-table thead th{
+    background:#0f172a;
+    color:#fff;
+    padding:14px;
+    font-size:14px;
+    font-weight:600;
+    white-space:nowrap;
+}
+
+.view-students-page .erp-table tbody td{
+    padding:14px;
+    border-bottom:1px solid #e2e8f0;
+    font-size:14px;
+    color:#334155;
+    white-space:nowrap;
+}
+
+/* ROW HOVER */
+
+.view-students-page .erp-table tbody tr:hover{
+    background:#f8fafc;
+}
+
+/* ================= ACTION BUTTONS ================= */
+
+.view-students-page .action-btns{
+    min-width:170px;
+    white-space:nowrap;
+}
+
+.view-students-page .erp-btn-sm{
+    padding:7px 14px;
+    border-radius:8px;
+    font-size:13px;
+    font-weight:600;
+    text-decoration:none;
+    display:inline-block;
+    margin-right:6px;
+}
+
+/* EDIT */
+
+.view-students-page .erp-btn-edit{
+    background:#f59e0b;
+    color:#fff;
+}
+
+.view-students-page .erp-btn-edit:hover{
+    background:#d97706;
+}
+
+/* DELETE */
+
+.view-students-page .erp-btn-delete{
+    background:#ef4444;
+    color:#fff;
+}
+
+.view-students-page .erp-btn-delete:hover{
+    background:#dc2626;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.view-students-page .erp-page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.view-students-page .erp-filter-grid{
+    grid-template-columns:1fr;
+}
+
+.view-students-page .erp-btn-dark{
+    width:100%;
+}
+
+}
+
+/* EXTRA SAFETY */
+
+.view-students-page *{
+    max-width:100%;
+}

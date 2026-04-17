@@ -1,0 +1,118 @@
+/* ==================================
+ADD COURSE PAGE PERSONAL CSS
+NO GLOBAL CONFLICT
+================================== */
+
+.admin-course-add-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.admin-course-add-page .page-header{
+    margin-bottom:22px;
+}
+
+.admin-course-add-page .page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* CARD */
+
+.admin-course-add-page .course-card{
+    background:#fff;
+    border-radius:14px;
+    padding:24px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+    max-width:600px;
+}
+
+.admin-course-add-page .course-card h2{
+    font-size:20px;
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+/* FORM */
+
+.admin-course-add-page .form-group{
+    margin-bottom:18px;
+}
+
+.admin-course-add-page label{
+    display:block;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:#334155;
+}
+
+.admin-course-add-page input{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    font-size:14px;
+    background:#f8fafc;
+    transition:.2s;
+}
+
+.admin-course-add-page input:focus{
+    border-color:#2563eb;
+    background:#fff;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* BUTTONS */
+
+.admin-course-add-page .form-actions{
+    display:flex;
+    gap:12px;
+    margin-top:10px;
+}
+
+.admin-course-add-page .btn-save{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.admin-course-add-page .btn-save:hover{
+    background:#1e40af;
+}
+
+.admin-course-add-page .btn-cancel{
+    background:#f1f5f9;
+    color:#0f172a;
+    padding:12px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.admin-course-add-page .course-card{
+    padding:18px;
+}
+
+.admin-course-add-page .form-actions{
+    flex-direction:column;
+}
+
+.admin-course-add-page .btn-save,
+.admin-course-add-page .btn-cancel{
+    width:100%;
+    text-align:center;
+}
+
+}

@@ -1,0 +1,157 @@
+/* ===============================
+EDIT PARENT PAGE PERSONAL CSS
+NO GLOBAL CONFLICT
+=============================== */
+
+.parent-edit-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.parent-edit-page .page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.parent-edit-page .page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* CARD */
+
+.parent-edit-page .parent-edit-card{
+    background:#fff;
+    border-radius:14px;
+    padding:24px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+/* FORM */
+
+.parent-edit-page .parent-edit-form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* GRID */
+
+.parent-edit-page .form-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+/* FULL WIDTH */
+
+.parent-edit-page .form-group.full{
+    grid-column:1/-1;
+}
+
+/* LABEL */
+
+.parent-edit-page label{
+    font-size:14px;
+    font-weight:600;
+    color:#334155;
+    margin-bottom:6px;
+    display:block;
+}
+
+/* INPUT + TEXTAREA */
+
+.parent-edit-page input,
+.parent-edit-page textarea{
+    width:100%;
+    padding:12px 14px;
+    border:1px solid #e2e8f0;
+    border-radius:10px;
+    font-size:14px;
+    background:#f8fafc;
+    transition:.2s;
+}
+
+.parent-edit-page textarea{
+    min-height:90px;
+    resize:vertical;
+}
+
+.parent-edit-page input:focus,
+.parent-edit-page textarea:focus{
+    border-color:#2563eb;
+    background:#fff;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* ACTION BUTTONS */
+
+.parent-edit-page .form-actions{
+    display:flex;
+    gap:12px;
+    margin-top:10px;
+}
+
+/* SAVE */
+
+.parent-edit-page .btn-save{
+    background:#2563eb;
+    color:#fff;
+    padding:11px 22px;
+    border-radius:10px;
+    border:none;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.parent-edit-page .btn-save:hover{
+    background:#1e40af;
+}
+
+/* CANCEL */
+
+.parent-edit-page .btn-cancel{
+    background:#f1f5f9;
+    color:#0f172a;
+    padding:11px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.parent-edit-page .form-grid{
+    grid-template-columns:1fr;
+}
+
+.parent-edit-page .page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.parent-edit-page .form-actions{
+    flex-direction:column;
+}
+
+.parent-edit-page .btn-save,
+.parent-edit-page .btn-cancel{
+    width:100%;
+    text-align:center;
+}
+
+}
+
+/* SAFETY */
+
+.parent-edit-page *{
+    max-width:100%;
+}

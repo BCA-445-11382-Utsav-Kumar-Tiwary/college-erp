@@ -1,0 +1,179 @@
+/* ===============================
+VIEW TEACHERS PAGE CSS
+No Global Conflict
+================================ */
+
+/* PAGE WRAPPER */
+.view-teachers-wrapper{
+    padding:5px;
+}
+
+/* PAGE HEADER */
+.view-teachers-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.view-teachers-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* ADD BUTTON */
+.view-teachers-add-btn{
+    background:#2563eb;
+    color:#fff;
+    padding:10px 18px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.2s;
+}
+
+.view-teachers-add-btn:hover{
+    background:#1e40af;
+}
+
+/* SEARCH CARD */
+.view-teachers-search-card{
+    background:#fff;
+    padding:18px;
+    border-radius:14px;
+    margin-bottom:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+.view-teachers-search-form{
+    display:flex;
+    gap:12px;
+}
+
+.view-teachers-search-input{
+    flex:1;
+    padding:12px;
+    border:1px solid #e2e8f0;
+    border-radius:8px;
+    font-size:14px;
+}
+
+/* TABLE CARD */
+.view-teachers-card{
+    background:#fff;
+    border-radius:14px;
+    padding:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+/* TABLE */
+.view-teachers-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.view-teachers-table th{
+    background:#0f172a;
+    color:#fff;
+    padding:12px;
+    font-size:14px;
+}
+
+.view-teachers-table td{
+    padding:12px;
+    border-bottom:1px solid #e2e8f0;
+    font-size:14px;
+}
+
+/* ACTION BUTTONS */
+.view-teachers-btn{
+    padding:6px 12px;
+    border-radius:6px;
+    font-size:13px;
+    text-decoration:none;
+    margin-right:6px;
+}
+
+.view-teachers-edit{
+    background:#f59e0b;
+    color:#fff;
+}
+
+.view-teachers-delete{
+    background:#ef4444;
+    color:#fff;
+}
+
+/* NO DATA */
+.view-teachers-no-data{
+    text-align:center;
+    color:#64748b;
+    padding:20px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+.view-teachers-search-form{
+    flex-direction:column;
+}
+
+.view-teachers-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+}
+
+
+}
+/* ===== TABLE FIX ===== */
+
+.view-teachers-table{
+    width:100%;
+    border-collapse:collapse;
+    table-layout:auto;
+}
+
+.view-teachers-table th,
+.view-teachers-table td{
+    padding:14px 16px;
+    vertical-align:middle;
+    white-space:nowrap;
+}
+
+/* ===== ACTION COLUMN FIX ===== */
+
+.view-teachers-table td:last-child{
+    min-width:180px;
+}
+
+/* ===== BUTTON GROUP FIX ===== */
+
+.view-teachers-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:7px 14px;
+    font-size:13px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-right:6px;
+}
+
+/* ===== CARD FIX ===== */
+
+.view-teachers-card{
+    overflow-x:auto;
+    padding:20px;
+}
+
+/* ===== MOBILE SAFE ===== */
+
+@media(max-width:900px){
+
+.view-teachers-table{
+    min-width:700px;
+}
+
+}

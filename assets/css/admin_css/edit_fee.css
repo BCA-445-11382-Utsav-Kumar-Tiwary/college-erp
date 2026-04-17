@@ -1,0 +1,82 @@
+/* PAGE */
+.editfee-page{
+padding:30px;
+max-width:900px;
+}
+
+/* HEADER */
+.editfee-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:25px;
+}
+
+.editfee-header h1{
+font-size:26px;
+font-weight:700;
+color:#0f172a;
+}
+
+/* BACK BUTTON — GREY */
+.editfee-back-btn{
+display:inline-block !important;
+background:#f1f5f9 !important;
+color:#0f172a !important;
+padding:10px 20px !important;
+border-radius:10px !important;
+text-decoration:none !important;
+font-weight:600 !important;
+border:1px solid #e2e8f0 !important;
+transition:.2s;
+}
+
+.editfee-back-btn:hover{
+background:#e2e8f0 !important;
+}
+
+/* CARD */
+.editfee-card{
+background:#ffffff;
+padding:25px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* FORM */
+.editfee-form{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.editfee-group label{
+font-size:14px;
+font-weight:600;
+margin-bottom:6px;
+display:block;
+color:#334155;
+}
+
+.editfee-group input{
+width:100%;
+padding:11px;
+border-radius:10px;
+border:1px solid #e2e8f0;
+font-size:14px;
+}
+
+/* SUBMIT BUTTON */
+.editfee-submit{
+background:#2563eb;
+color:#fff;
+border:none;
+padding:12px;
+border-radius:10px;
+font-weight:600;
+cursor:pointer;
+}
+
+.editfee-submit:hover{
+background:#1e40af;
+}

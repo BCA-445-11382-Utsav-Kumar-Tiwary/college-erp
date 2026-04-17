@@ -1,0 +1,140 @@
+/* ===============================
+VIEW NOTICES PERSONAL CSS
+NO GLOBAL CONFLICT
+=============================== */
+
+.view-notices-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.view-notices-page .page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.view-notices-page .page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* CARD */
+
+.view-notices-page .notice-card{
+    background:#fff;
+    border-radius:14px;
+    padding:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+/* TABLE WRAP */
+
+.view-notices-page .table-wrap{
+    width:100%;
+    overflow-x:auto;
+}
+
+/* TABLE */
+
+.view-notices-page .notice-table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:900px;
+}
+
+.view-notices-page .notice-table th{
+    background:#0f172a;
+    color:#fff;
+    padding:14px;
+    font-size:14px;
+    text-align:left;
+}
+
+.view-notices-page .notice-table td{
+    padding:14px;
+    border-bottom:1px solid #e2e8f0;
+    font-size:14px;
+    vertical-align:top;
+}
+
+/* TITLE */
+
+.view-notices-page .title{
+    font-weight:600;
+    color:#0f172a;
+}
+
+/* DESCRIPTION */
+
+.view-notices-page .desc{
+    color:#475569;
+    max-width:400px;
+}
+
+/* ACTION BUTTONS */
+
+.view-notices-page .action-btns{
+    white-space:nowrap;
+}
+
+.view-notices-page .btn-sm{
+    padding:7px 14px;
+    border-radius:8px;
+    font-size:13px;
+    font-weight:600;
+    text-decoration:none;
+    display:inline-block;
+    margin-right:6px;
+}
+
+/* EDIT */
+
+.view-notices-page .btn-edit{
+    background:#f59e0b;
+    color:#fff;
+}
+
+.view-notices-page .btn-edit:hover{
+    background:#d97706;
+}
+
+/* DELETE */
+
+.view-notices-page .btn-delete{
+    background:#ef4444;
+    color:#fff;
+}
+
+.view-notices-page .btn-delete:hover{
+    background:#dc2626;
+}
+
+/* NO DATA */
+
+.view-notices-page .no-data{
+    text-align:center;
+    color:#64748b;
+    padding:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.view-notices-page .page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+}
+
+/* EXTRA SAFETY */
+
+.view-notices-page *{
+    max-width:100%;
+}

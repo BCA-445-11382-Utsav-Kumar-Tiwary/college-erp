@@ -1,0 +1,112 @@
+.fee-container{
+padding:25px;
+}
+
+/* HEADER */
+.page-header h2{
+margin:0;
+font-size:26px;
+}
+
+.page-header p{
+color:#64748b;
+margin-top:5px;
+}
+
+/* SUMMARY CARD */
+.fee-summary-card{
+background:#fff;
+padding:25px;
+border-radius:14px;
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
+margin-top:20px;
+}
+
+/* STUDENT INFO */
+.student-info{
+margin-bottom:20px;
+font-size:15px;
+}
+
+/* GRID */
+.fee-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+/* BOX */
+.fee-box{
+padding:20px;
+border-radius:12px;
+color:#fff;
+}
+
+.fee-box h4{
+margin:0;
+font-size:14px;
+}
+
+.fee-box p{
+margin-top:8px;
+font-size:22px;
+font-weight:700;
+}
+
+/* COLORS */
+.total{ background:#2563eb; }
+.paid{ background:#16a34a; }
+.due{ background:#dc2626; }
+.status{ background:#7c3aed; }
+
+/* LAST PAYMENT */
+.last-payment{
+margin-top:20px;
+font-size:15px;
+}
+
+/* HISTORY */
+.history-card{
+background:#fff;
+margin-top:25px;
+padding:20px;
+border-radius:14px;
+box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* TABLE */
+.fee-table{
+width:100%;
+border-collapse:collapse;
+}
+
+.fee-table th{
+background:#0f172a;
+color:#fff;
+padding:12px;
+}
+
+.fee-table td{
+padding:12px;
+border-bottom:1px solid #eee;
+text-align:center;
+}
+
+/* PRINT BUTTON */
+.print-btn{
+background:#2563eb;
+color:#fff;
+border:none;
+padding:10px 16px;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* BACK */
+.back-btn{
+display:inline-block;
+margin-top:20px;
+color:#2563eb;
+font-weight:600;
+text-decoration:none;
+}

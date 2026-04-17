@@ -1,0 +1,124 @@
+/* ================================
+ADD SUBJECT PAGE PERSONAL CSS
+NO GLOBAL CONFLICT
+================================ */
+
+.add-subject-page{
+    width:100%;
+}
+
+/* HEADER */
+
+.add-subject-page .page-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.add-subject-page .page-header h1{
+    font-size:26px;
+    font-weight:700;
+    color:#0f172a;
+}
+
+/* CARD */
+
+.add-subject-page .subject-card{
+    background:#fff;
+    padding:24px;
+    border-radius:14px;
+    box-shadow:0 6px 18px rgba(0,0,0,.06);
+}
+
+/* GRID */
+
+.add-subject-page .form-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:18px;
+}
+
+/* FORM GROUP */
+
+.add-subject-page .form-group label{
+    display:block;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:#334155;
+}
+
+.add-subject-page input,
+.add-subject-page select{
+    width:100%;
+    padding:12px 14px;
+    border-radius:10px;
+    border:1px solid #e2e8f0;
+    background:#f8fafc;
+    font-size:14px;
+    transition:.2s;
+}
+
+.add-subject-page input:focus,
+.add-subject-page select:focus{
+    outline:none;
+    border-color:#2563eb;
+    background:#fff;
+    box-shadow:0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* ACTIONS */
+
+.add-subject-page .form-actions{
+    margin-top:22px;
+    display:flex;
+    gap:12px;
+}
+
+/* BUTTONS */
+
+.add-subject-page .btn-save{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.add-subject-page .btn-save:hover{
+    background:#1e40af;
+}
+
+.add-subject-page .btn-cancel{
+    background:#f1f5f9;
+    color:#0f172a;
+    padding:12px 20px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.add-subject-page .page-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:12px;
+}
+
+.add-subject-page .form-actions{
+    flex-direction:column;
+}
+
+.add-subject-page .btn-save,
+.add-subject-page .btn-cancel{
+    width:100%;
+    text-align:center;
+}
+
+}
